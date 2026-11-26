@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">RYAN<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm <span>Ryan Ochieng</span></h1>
+
+        <h2>Creative Designer & Aspiring Developer</h2>
+
+        <p class="description">
+            I create creative designs and explore technology
+            to turn ideas into meaningful digital experiences.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+        <button id="themeBtn">Change Theme</button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a creative graphic designer and an aspiring
+            web developer passionate about design, technology
+            and innovation.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <p>My creative journey starts here.</p>
+    </section>
+
+    <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a project in mind? Let's work together.</p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Write your message..."
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <p id="formStatus"></p>
+
+    </form>
+</section><section id="skills">
+    <h2>My Skills</h2>
+    <p>My creative and technical abilities.</p>
+
+    <div class="skills-dashboard">
+
+        <div class="skill-bar">
+            <div class="skill-info">
+                <span>Graphic Design</span>
+                <span>80%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill" style="width:80%"></div>
+            </div>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-info">
+                <span>HTML</span>
+                <span>60%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill" style="width:60%"></div>
+            </div>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-info">
+                <span>CSS</span>
+                <span>50%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill" style="width:50%"></div>
+            </div>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-info">
+                <span>JavaScript</span>
+                <span>Learning</span>
+            </div>
+            <div class="progress">
+                <div class="progress-fill" style="width:15%"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <h2>My Skills</h2>
+    <p>Technologies and creative skills I'm developing.</p>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <h3>Graphic Design</h3>
+            <p>Logo Design • Branding • Posters</p>
+        </div>
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Building website structures</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Website styling and layouts</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Learning interactive websites</p>
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <p>© 2026 Ryan Ochieng. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #39ff70;
+    color: #080d0a;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+
+#backToTop:hover {
+    background: white;
+}
+<button id="backToTop">↑</button> 
+</body>
+</html>
